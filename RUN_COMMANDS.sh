@@ -1,0 +1,28 @@
+#!/bin/bash
+
+# Add yarn to PATH
+export PATH="$HOME/.local/node_modules/.bin:$PATH"
+
+echo "================================================"
+echo "Over-Collateralized Lending - Setup Instructions"
+echo "================================================"
+echo ""
+echo "You need to run these commands in 3 SEPARATE terminals:"
+echo ""
+echo "TERMINAL 1 - Start Local Blockchain:"
+echo "  cd ~/speedrun/challenge-over-collateralized-lending"
+echo "  export PATH=\"\$HOME/.local/node_modules/.bin:\$PATH\""
+echo "  yarn chain"
+echo ""
+echo "TERMINAL 2 - Deploy Contracts (after chain is running):"
+echo "  cd ~/speedrun/challenge-over-collateralized-lending"
+echo "  export PATH=\"\$HOME/.local/node_modules/.bin:\$PATH\""
+echo "  yarn deploy --reset"
+echo ""
+echo "TERMINAL 3 - Start Frontend (after deploy completes):"
+echo "  cd ~/speedrun/challenge-over-collateralized-lending"
+echo "  export PATH=\"\$HOME/.local/node_modules/.bin:\$PATH\""
+echo "  yarn start"
+echo ""
+echo "Then open: http://localhost:3000"
+echo "================================================"
